@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Markian Clicker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Markian Clicker</h1>
+    <p>Markians Owned: <span id="markians">0</span></p>
+    <p>Rebirths: <span id="rebirths">0</span></p>
+
+    <div class="game-area">
+      <img id="markian" src="markian.png" alt="Markian" width="250">
+
+      <!-- Scrollable shop -->
+      <div id="shop">
+        <h2>Shop</h2>
+        <div id="upgrades"></div>
+      </div>
+    </div>
+
+    <p><button id="rebirthBtn">Rebirth - Cost: <span id="rebirthCost">100</span></button></p>
+
+    <!-- Secret code input -->
+    <div id="secretCodeContainer">
+      <input type="text" id="secretCodeInput" placeholder="Enter secret code">
+      <button id="secretCodeBtn">Enter</button>
+    </div>
+
+    <!-- Reset progress button -->
+    <p><button id="resetBtn">Reset Progress</button></p>
+
+    <audio id="clickSound" src="click.mp3"></audio>
+    <audio id="bgMusic" src="music.mp3" loop autoplay></audio>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

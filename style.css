@@ -1,0 +1,111 @@
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  color: #fff;
+}
+
+.container {
+  margin-top: 50px;
+  background: rgba(0,0,0,0.3);
+  padding: 30px;
+  border-radius: 20px;
+  display: inline-block;
+  position: relative;
+}
+
+.game-area {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 30px;
+}
+
+img {
+  cursor: pointer;
+  border: 5px solid #fff;
+  border-radius: 50%;
+  margin: 20px;
+  transition: transform 0.1s;
+}
+
+img:active {
+  transform: scale(1.1);
+}
+
+/* Scrollable shop */
+#shop {
+  max-height: 500px;
+  width: 300px;
+  overflow-y: auto;
+  background: rgba(255,255,255,0.1);
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+#upgrades button {
+  width: 90%;
+  margin: 5px 0;
+  padding: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  background: #ff6f61;
+  color: #fff;
+  font-weight: bold;
+  transition: transform 0.1s, background 0.2s;
+}
+
+#upgrades button:hover {
+  background: #ff3b2f;
+  transform: scale(1.05);
+}
+
+span.floating {
+  position: absolute;
+  font-weight: bold;
+  color: #fff;
+  font-size: 20px;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1000;
+}
+
+#secretCodeContainer {
+  margin-top: 20px;
+}
+
+#secretCodeInput {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  margin-right: 5px;
+}
+#secretCodeBtn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  background: #4caf50;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+#secretCodeBtn:hover {
+  background: #45a049;
+}
+
+#resetBtn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  background: #f44336;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+#resetBtn:hover {
+  background: #d32f2f;
+}
